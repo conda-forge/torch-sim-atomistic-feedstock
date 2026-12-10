@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.6.2"
+  version: "0.7.0"
 
 package:
   name: torch-sim-atomistic
@@ -9,11 +9,11 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/torch-sim-atomistic/torch_sim_atomistic-${{ version }}.tar.gz
-  sha256: 575f58f5c02beab2ed1d1f3490fcf0963c0224227251cc48cf94f0408124cd65
+  sha256: 7b1cebe7552626c94644f32a816c97d0235f2f1078fd76c3b5e76887811b658f
 
 build:
   number: 0
-  skip: 
+  skip:
     - match(python, "<3.12")
     - match(python, ">3.14")
     - osx
